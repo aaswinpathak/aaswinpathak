@@ -12,8 +12,8 @@ Always interested in learning more!
 
 
 Fun Facts:
-  -I have 2 fish
-  -I don't like tea
+  - I have 2 fish
+  - I don't like tea
   - Ted Lasso is my favorite show
   - Hobbies: soccer, gym, building things
 <!--
