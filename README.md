@@ -4,7 +4,7 @@ I'm Aaswin, an aspiring engineer based in Chicago.
 
 I have been trying to design and build whatever I can imagine, working with CAD and electronics.
 
-I have been learning javascript, HTML, and CSS through both my school classes and online courses such as freeCodeAcademy.
+I have been learning javascript, HTML, and CSS through both my school classes and online courses such as freeCodeCamp.
 
 I am not currently working on a big project, however, I have been playing around with browser video games(posted on my itch.io).
 
